@@ -1,0 +1,31 @@
+--- ANALYSIS REPORT: early_warning.csv ---
+SYSTEM STATUS: CRITICAL - RANSOMWARE DETECTED
+Action: EMERGENCY: Automated system lockdown initiated.
+------------------------------
+--- PRIMARY EVIDENCE ---
+Abnormal behaviour was first detected at Row 36.
+
+Critical breach evidence at Row 4039:
+-> File Write Rate: 52 (MEDIUM RISK)
+-> File Rename Count: 6 (MEDIUM RISK)
+-> Process Count: 46 (MEDIUM RISK)
+-> Failed Logon Count: 5 (MEDIUM RISK)
+-> Outbound Conn Count: 22 (MEDIUM RISK)
+-> Smb Conn Count: 25 (HIGH RISK)
+------------------------------
+--- DETECTION LOG ---
+Incident Timeline (Row IDs): 36, 51, 57, 112, 122, 126, 127, 134, 135, 137, 139, 169, 175, 185, 238...
+Total Points of Interest: 527 (10.5% Anomaly Rate)
+------------------------------
+--- EVALUATION ---
+Precision: 0.569
+Recall: 1.000
+False Positive Rate: 0.048
+Time-to-Detection Delay: 0 row(s)
+First True Abnormal Row: 4005
+First Detected Abnormal Row: 4005
+------------------------------
+--- AUDIT METADATA ---
+Timestamp: 21-04-2026 15:38:23
+Detection Mode: Isolation Forest (Dynamic Ruleset)
+Data Scope: 5000 Rows Analysed

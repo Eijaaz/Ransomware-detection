@@ -1,0 +1,22 @@
+--- ANALYSIS REPORT: normal_traffic.csv ---
+SYSTEM STATUS: NORMAL
+Action: No intervention required. Monitoring continues.
+------------------------------
+--- PRIMARY EVIDENCE ---
+No significant ransomware-like threshold breaches detected.
+Low-level model anomalies observed as baseline noise: 250 point(s).
+------------------------------
+--- DETECTION LOG ---
+Incident Timeline (Row IDs): 36, 51, 57, 112, 122, 126, 127, 134, 135, 137, 139, 169, 175, 185, 238...
+Total Points of Interest: 250 (5.0% Anomaly Rate)
+------------------------------
+--- EVALUATION ---
+Precision: 0.000
+Recall: 0.000
+False Positive Rate: 0.050
+Time-to-Detection Delay: N/A
+------------------------------
+--- AUDIT METADATA ---
+Timestamp: 21-04-2026 15:38:07
+Detection Mode: Isolation Forest (Dynamic Ruleset)
+Data Scope: 5000 Rows Analysed
